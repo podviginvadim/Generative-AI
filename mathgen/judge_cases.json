@@ -1,0 +1,22 @@
+[
+  {"student": "2*x", "reference": "2*x", "answer_type": "sympy_expr", "label": true, "note": "идентично"},
+  {"student": "2x", "reference": "2*x", "answer_type": "sympy_expr", "label": true, "note": "неявное умножение"},
+  {"student": "x^2", "reference": "x**2", "answer_type": "sympy_expr", "label": true, "note": "caret vs **"},
+  {"student": "sin(x)^2 + cos(x)^2", "reference": "1", "answer_type": "sympy_expr", "label": true, "note": "триг. тождество"},
+  {"student": "1/2", "reference": "0.5", "answer_type": "number", "label": true, "note": "дробь vs десятичная"},
+  {"student": "0,5", "reference": "1/2", "answer_type": "number", "label": true, "note": "десятичная запятая"},
+  {"student": "2*x*cos(x) + x^2*sin(x)", "reference": "x**2*sin(x) + 2*x*cos(x)", "answer_type": "sympy_expr", "label": true, "note": "перестановка слагаемых"},
+  {"student": "-2, 3", "reference": "{3, -2}", "answer_type": "set", "label": true, "note": "порядок корней"},
+  {"student": "2 + 3", "reference": "5", "answer_type": "number", "label": true, "note": "невычисленное"},
+  {"student": "sqrt(4)", "reference": "2", "answer_type": "number", "label": true, "note": "корень"},
+  {"student": "x + 1", "reference": "x + 2", "answer_type": "sympy_expr", "label": false, "note": "разные выражения"},
+  {"student": "2*x", "reference": "x**2", "answer_type": "sympy_expr", "label": false, "note": "путает производную"},
+  {"student": "3", "reference": "5", "answer_type": "number", "label": false, "note": "просто неверно"},
+  {"student": "1, 2", "reference": "2, 3", "answer_type": "set", "label": false, "note": "неверные корни"},
+  {"student": "0.49", "reference": "0.5", "answer_type": "number", "label": false, "note": "близко, но неверно"},
+  {"student": "cos(x)", "reference": "-cos(x)", "answer_type": "sympy_expr", "label": false, "note": "потерян знак"},
+  {"student": "x**2 + C", "reference": "x**2", "answer_type": "sympy_expr", "label": false, "note": "лишняя константа без объявления"},
+  {"student": "абвгд", "reference": "5", "answer_type": "number", "label": false, "note": "мусорный ввод"},
+  {"student": "", "reference": "5", "answer_type": "number", "label": false, "note": "пустой ввод"},
+  {"student": "2/4", "reference": "1/2", "answer_type": "number", "label": true, "note": "несокращённая дробь"}
+]
